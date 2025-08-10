@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LocalStorage Quiz App</title>
+  <link rel="stylesheet" href="style .css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Registration -->
+    <div id="register">
+      <h2>Register</h2>
+      <input type="text" id="regName" placeholder="Name"><br>
+      <input type="email" id="regEmail" placeholder="Email"><br>
+      <input type="password" id="regPassword" placeholder="Password"><br>
+      <button onclick="registerUser()">Register</button>
+      <p>Already registered? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+
+    <!-- Login -->
+    <div id="login" class="hidden">
+      <h2>Login</h2>
+      <input type="email" id="loginEmail" placeholder="Email"><br>
+      <input type="password" id="loginPassword" placeholder="Password"><br>
+      <button onclick="loginUser()">Login</button>
+    </div>
+
+    <!-- Quiz Section -->
+    <div id="quizSection" class="hidden">
+      <h2>Quiz</h2>
+      <div id="timer">Time left: 30:00</div>
+      <div id="questionContainer"></div>
+      <button onclick="nextQuestion()">Next</button>
+    </div>
+
+    <!-- Result -->
+    <div id="resultSection" class="hidden">
+      <h2>Result</h2>
+      <p id="resultText"></p>
+      <button onclick="viewPastResults()">View Past Results</button>
+      <button onclick="resetApp()">Start Over</button>
+    </div>
+
+    <!-- Past Attempts -->
+    <div id="pastAttemptsSection" class="hidden">
+      <h2>Past Attempts</h2>
+      <ul id="pastAttemptsList"></ul>
+      <button onclick="resetApp()">Back</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
